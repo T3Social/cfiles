@@ -1,6 +1,10 @@
 Changelog
 =========
 
+0.19.4 (Unreleased)
+-------------------
+- Enh: Automated code refactoring for HumHub 1.19 using Rector
+
 0.19.3 - November 3, 2026
 -------------------------
 - Fix #298: Folder titles are now HTML-encoded in the "Move files" dialog (GHSA-j5vj-jfm4-2x2g); the current folder is now selected and expanded when the dialog opens; selected folder highlight no longer hides tree connectors; removed a missing icon reference
